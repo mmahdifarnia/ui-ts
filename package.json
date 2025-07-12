@@ -1,0 +1,22 @@
+{
+  "name": "@mirror-map/ui",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@tailwindcss/postcss": "catalog:",
+    "import": "^0.0.6",
+    "postcss": "catalog:",
+    "tailwind-merge": "^3.3.1",
+    "tailwindcss": "catalog:"
+  },
+  "devDependencies": {
+    "@types/react": "catalog:",
+    "sass": "catalog:",
+    "typescript": "catalog:"
+  },
+  "exports": {
+    "./ui.sass": "./_ui.sass",
+    "./components": "./components/index.ts",
+    "./fonts": "./fonts/index.ts"
+  }
+}
