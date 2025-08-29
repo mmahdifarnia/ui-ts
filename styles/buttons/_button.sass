@@ -6,14 +6,12 @@
 @utility bg-button-enabled
   background: linear-gradient(97.43deg, #F9C597 -13.33%, #F5A45D 17%, #F8C292 44.07%, #FBDBBE 60.22%, #F7B67D 95.90%, #F9C89C 129.57%, #FBDBBE 161.09%)
 
-// @utility border-button-disabl
-
 @layer components
   .button-wrapper
     @apply relative flex items-center justify-center
     .button
       clip-path: polygon(0 50%, 11.11% 19.56%,11.11% 0,88.89% 0%,88.89% 19.56%,100% 50%,88.89% 80.44%,88.89% 100%,11.11% 100%,11.11% 80.44%,0 50%)
-      @apply  flex items-center justify-center  bg-primary-500 cursor-pointer
+      @apply flex items-center justify-center bg-primary-500 cursor-pointer z-20
       .button-inside1
         clip-path: polygon(0 50%, 11.11% 19.56%,11.11% 0,88.89% 0%,88.89% 19.56%,100% 50%,88.89% 80.44%,88.89% 100%,11.11% 100%,11.11% 80.44%,0 50%)
         @apply flex items-center justify-center  bg-support-600
@@ -32,7 +30,7 @@
 
     .rect-l
       rotate: -45deg
-      @apply absolute -z-10 -left-1 md:w-[32px] md:h-[32px] w-[18.29px] h-[18.29px] border-2 border-primary-500
+      @apply absolute -left-1 md:w-[32px] md:h-[32px] w-[18.29px] h-[18.29px] border-2 border-primary-500
     .rect-r
       rotate: 45deg
-      @apply absolute -z-10 -right-1 md:w-[32px] md:h-[32px] w-[18.29px] h-[18.29px] border-2 border-primary-500
+      @apply absolute -right-1 md:w-[32px] md:h-[32px] w-[18.29px] h-[18.29px] border-2 border-primary-500

@@ -17,7 +17,7 @@ const StarBg = ({ src, className, draggable }: StarBgProps) => {
       priority
       draggable={draggable}
       className={twMerge(
-        "fixed inset-0 w-full object-cover opacity-50 bg-transparent",
+        "fixed inset-0 w-full object-cover opacity-50 bg-transparent ",
         className
       )}
     />

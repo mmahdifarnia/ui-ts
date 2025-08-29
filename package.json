@@ -2,6 +2,9 @@
   "name": "@mirror-map/ui",
   "version": "1.0.0",
   "private": true,
+  "publishConfig": {
+    "registry": "https://gitlab.testiny.ir/api/v4/projects/4/packages/npm/"
+  },
   "dependencies": {
     "@tailwindcss/postcss": "catalog:",
     "import": "^0.0.6",
