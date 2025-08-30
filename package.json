@@ -1,8 +1,18 @@
 {
   "name": "@mirror-map/ui",
   "version": "1.0.0",
+  "files": [
+    "dist"
+  ],
+  "types": "dist/index.d.ts",
   "publishConfig": {
-    "registry": "https://gitlab.testiny.ir/api/v4/groups/4/-/packages/npm/"
+    "registry": "https://gitlab.testiny.ir/api/v4/projects/4/packages/npm/"
+  },
+  "scripts": {
+    "clean": "rimraf dist",
+    "build": "tsc -p tsconfig.build.json && pnpm run copy:assets",
+    "copy:assets": "mkdir -p dist/styles dist/fonts/boston && cp -r styles/* dist/styles/ && cp -r fonts/boston/* dist/fonts/boston/ && cp _ui.sass dist/_ui.sass",
+    "publish:gitlab": "pnpm run clean && pnpm run build && pnpm publish"
   },
   "dependencies": {
     "@tailwindcss/postcss": "catalog:",
@@ -14,11 +24,20 @@
   "devDependencies": {
     "@types/react": "catalog:",
     "sass": "catalog:",
-    "typescript": "catalog:"
+    "typescript": "catalog:",
+    "rimraf": "^6.0.1"
   },
   "exports": {
-    "./ui.sass": "./_ui.sass",
-    "./components": "./components/index.ts",
-    "./fonts": "./fonts/index.ts"
+    "./components": {
+      "types": "./dist/components/index.d.ts",
+      "import": "./dist/components/index.js",
+      "require": "./dist/components/index.cjs"
+    },
+    "./fonts": {
+      "types": "./dist/fonts/index.d.ts",
+      "import": "./dist/fonts/index.js",
+      "require": "./dist/fonts/index.cjs"
+    },
+    "./_ui.sass": "./dist/_ui.sass"
   }
 }

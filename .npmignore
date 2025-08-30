@@ -1,0 +1,20 @@
+node_modules
+
+# Exclude sources; publish built dist only
+*.ts
+*.tsx
+components/
+fonts/
+
+# Keep built output and main sass entry
+!dist/**
+!_ui.sass
+!styles/**
+
+# VCS and tests
+.git
+.gitignore
+**/*.test.*
+**/*.spec.*
+**/__tests__/**
+**/__mocks__/**
